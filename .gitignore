@@ -1,0 +1,19 @@
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Diagnostic artifacts
+/diagnostics/
+/TC_LOGIN_*.png
+
+# Playwright MCP generated artifacts
+/.playwright-mcp/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
